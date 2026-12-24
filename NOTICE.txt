@@ -1,0 +1,16 @@
+Flick's Refresh model
+
+This file combines and modifies these models. SDXL's weights were rounded to 8 bits, the VAE's to 16, the layers that read a text prompt were replaced with constants for an empty prompt, and ONNX graphs were added.
+
+- Stable Diffusion XL 1.0 base by Stability AI (https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0), CreativeML Open RAIL++-M License. LICENSE.md beside this file is a copy. The limits on use in its Attachment A apply to this file too, and to anyone you pass it on to.
+- SDXL-VAE-FP16-Fix by Ollin Boer Bohan (https://huggingface.co/madebyollin/sdxl-vae-fp16-fix), MIT License
+
+MIT License
+
+Copyright (c) Ollin Boer Bohan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
